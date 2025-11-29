@@ -1,0 +1,61 @@
+{
+  "eval_set_id": "food_lookup_integration_suite",
+  "eval_cases": [
+    {
+      "eval_id": "detail about banana",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "Please provide nutritional information about banana."
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Bananas are rich in potassium, vitamin C, and dietary "
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "food_lookup"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "detail about almonds",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "Please provide nutritional information about almonds."
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Almonds are a good source of healthy fats, protein, "
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "food_lookup"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

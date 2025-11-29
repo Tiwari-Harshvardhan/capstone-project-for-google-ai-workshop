@@ -1,0 +1,61 @@
+{
+  "eval_set_id": "drug_label_lookup_integration_suite",
+  "eval_cases": [
+    {
+      "eval_id": "detail about ibuprofen",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "Please provide details about ibuprofen."
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Ibuprofen is a nonsteroidal anti-inflammatory drug "
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "drug_label_lookup"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "detail about aspirin",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "Please provide details about aspirin."
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Aspirin is used to reduce fever and relieve mild to moderate "
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "drug_label_lookup"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
